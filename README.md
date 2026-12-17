@@ -4,8 +4,8 @@ Public data-and-code archive for the CSF submission: numerical experiments of a
 three-species cyclically-dominated (rock–paper–scissors) reactive–diffusion model
 under single-species transport control (the "clearance threshold" study).
 
-**Suggested repository name:** `csf-clearance-thresholds-data`
-**Suggested licence:** CC-BY 4.0 (code + data) — *pending owner decision*;
+**Repository name:** `csf-clearance-thresholds-data` — fixed (owner ruling 2026-12-18).
+**Licence:** CC-BY 4.0 (code + data) — fixed (owner ruling 2026-12-18);
 Elsevier's standard data-availability wording accepts a public repository with DOI.
 
 ## Contents
@@ -25,7 +25,6 @@ Elsevier's standard data-availability wording accepts a public repository with D
 | `mseed26/` | Multi-seed re-runs of the four certified spiral-sea points (certified-seed source) | main §SM3.8 five-seed spread claim |
 | `spiralsea/` | Seed-sensitivity archive (c0sense results only) | SI Table `tab:t_c0sense` |
 | `figsrc/ct_trace/` | Figure-generation scripts for the c–T trace panel | — |
-| `代码论文互账_1204.md` | Internal code↔paper reconciliation ledger (kept for provenance; internal doc) | — |
 | `README_num原库.md` | Original solver README (method, numerical recipe, self-tests) | — |
 
 ## Reproduction entry points
@@ -99,6 +98,9 @@ Per-file specifics:
   analysis scripts read it in place (`sweep/measure_sigma_us/sigma_field.npz`).
 - PNG figures and run logs (`*_run.log`, `DONE_*.txt`, `batch.log`): process
   artifacts, excluded by policy.
+- 代码论文互账_1204.md (internal code↔paper reconciliation ledger): NOT part of
+  the public archive — it cites internal line numbers; any residual copy in the
+  repo must be removed (owner ruling 2026-12-18).
 - `__pycache__`, `*.pyc`, `*.bak`: excluded.
 - Machine-specific Windows launcher paths (see note above).
 
@@ -118,11 +120,12 @@ read-only copy; source tree untouched.
    for the DOI. GitHub alone does not mint a DOI, so the SI sentence would
    need rewording if GitHub-only.
 
-## Pending owner decisions
+## Owner decisions (ruling 2026-12-18 — finalized)
 
-- Licence: CC-BY 4.0 proposed (vs. Elsevier-standard data licence).
-- Repository name: `csf-clearance-thresholds-data` proposed.
-- Push account / organization (GitHub) and Zenodo upload owner.
-- Whether to include the internal reconciliation ledger
-  (`代码论文互账_1204.md`) in the public archive (it cites internal line
-  numbers; kept here for provenance, may be dropped for the public release).
+- Repository name: `csf-clearance-thresholds-data` — fixed.
+- Licence: CC-BY 4.0 (code + data) — fixed.
+- Internal reconciliation ledger (`代码论文互账_1204.md`): not in the public
+  archive (internal line-number citations); any residual file in the repo
+  must be removed.
+- Still open (submission logistics only): push account / organization
+  (GitHub) and Zenodo upload owner.
