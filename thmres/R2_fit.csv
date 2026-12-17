@@ -1,0 +1,16 @@
+﻿kind,tag,c,T_end,T_ext,Ms_end_over_L2,residual,source_npz
+point,E3T600,0.3,600.000000000002,,0.069572,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p3_a0.98_D1.0_N128_E3T600/run.npz
+point,E3T600,0.4,600.000000000002,,0.0252984,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p4_a0.98_D1.0_N128_E3T600/run.npz
+point,E3T600,0.5,600.000000000002,521.175,0.00571138,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p5_a0.98_D1.0_N128_E3T600/run.npz
+point,E3T1200,0.3,1199.9999999994563,,0.0469604,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p3_a0.98_D1.0_N128_E3T1200/run.npz
+point,E3T1200,0.4,1199.9999999994563,964.151,0.00590965,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p4_a0.98_D1.0_N128_E3T1200/run.npz
+point,E3T1200,0.5,1199.9999999994563,521.175,0.000197631,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p5_a0.98_D1.0_N128_E3T1200/run.npz
+point,E4T1200,0.5,1199.9999999994563,521.175,0.000197631,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p5_a0.98_D1.0_N128_E4T1200/run.npz
+point,E4T1200,1.0,1199.9999999994563,154.217,2.31296e-14,,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c1p0_a0.98_D1.0_N128_E4T1200/run.npz
+fitpt,E3T1200,0.4,,964.151,,-0.386,"used_in_fit(n=1,spread=0)"
+fitpt,E3T600,0.5,,521.175,,1.599,"used_in_fit(n=3,spread=0)"
+fitpt,E4T1200,1.0,,154.217,,-2.916,"used_in_fit(n=1,spread=0)"
+fit,free-c**,,,B=112.6279,c**=0.28323,R2=0.99997,model T_ext=B/(c-c**)
+fit,fixed-c**,,0.0,B=320.6173,,R2=0.79163,robustness
+fit,fixed-c**,,0.3,B=98.1393,,R2=0.99568,robustness
+fit,fixed-c**,,0.35,B=51.4642,,R2=0.87358,robustness

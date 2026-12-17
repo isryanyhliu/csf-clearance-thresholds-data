@@ -1,0 +1,28 @@
+{
+  "alpha_mode": "sym",
+  "alpha": 0.98,
+  "Ab": null,
+  "D": 1.0,
+  "N_grid": 128,
+  "L": 128.0,
+  "T_end": 1200.0,
+  "dt": 0.05,
+  "mode": "const",
+  "c_dir": [
+    1.0,
+    0.0
+  ],
+  "seed": 1,
+  "rec_every": 20,
+  "nspir": 2,
+  "ramp": 0.18,
+  "bnd_frac": 0.06,
+  "bnd_amp": 1.0,
+  "tmo": 900,
+  "solver": "num/rps_control.py RPSSolver (ETDRK2, 零改动)",
+  "repro_source": "num/sweep/results_v2.csv rows 42-44 (E3T1200 c=0.3/0.4/0.5) + num/sweep/v2_run.log rows 59-62; loop copied from num/sweep/sweep_driver_v2.py run_point",
+  "repro_check": "c=0.5 T=20 short run bitwise-equal to E3T1200 npz rows 0-20",
+  "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "c": 0.75,
+  "wall_s": 89.1005277633667
+}

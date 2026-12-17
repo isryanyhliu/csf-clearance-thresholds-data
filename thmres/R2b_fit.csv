@@ -1,0 +1,9 @@
+kind,tag,c,T_end,T_ext,Ms_end_over_L2,resid_3pt,resid_6pt,source_npz
+point,E3T1200,0.4,1200.0,964.151,0.00590965,-0.386,-2.245,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p4_a0.98_D1.0_N128_E3T1200/run.npz
+point,E3T1200,0.5,1200.0,521.175,0.000197631,1.599,11.740,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c0p5_a0.98_D1.0_N128_E3T1200/run.npz
+point,R2b,0.6,1200.0,347.247,3.33303e-06,,1.363,D:/AgentWork/20261203_paper博弈论/num/thmres/points_r2b/c0p6/run.npz
+point,R2b,0.7,1200.0,251.207,4.0022e-08,,-10.619,D:/AgentWork/20261203_paper博弈论/num/thmres/points_r2b/c0p7/run.npz
+point,R2b,0.75,1200.0,225.213,4.16994e-09,,-8.246,D:/AgentWork/20261203_paper博弈论/num/thmres/points_r2b/c0p75/run.npz
+point,E4T1200,1.0,1200.0,154.217,2.31296e-14,-2.916,2.791,D:/AgentWork/20261203_paper博弈论/num/sweep/points/v2_c1p0_a0.98_D1.0_N128_E4T1200/run.npz
+fit,"3pt(c=0.4,0.5,1.0)",,,B=112.6279,c**=0.28323,R2=0.99997,,model T_ext=B/(c-c**)
+fit,"6pt(c=0.4,0.5,0.6,0.7,0.75,1.0)",,,B=107.7371,c**=0.28852,R2=0.99926,,model T_ext=B/(c-c**)

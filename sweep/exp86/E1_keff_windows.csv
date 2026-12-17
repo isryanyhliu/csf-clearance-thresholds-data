@@ -1,0 +1,4 @@
+c_max,k_eff_w1_0_300,npts_w1,k_eff_w2_300_600,npts_w2,note
+0.5,nan,0,nan,0,ratioB_A=nan
+1.0,0.0167,147,0.022271,123,ratioB_A=1.33
+2.0,0.034126,69,0.082045,38,ratioB_A=2.4

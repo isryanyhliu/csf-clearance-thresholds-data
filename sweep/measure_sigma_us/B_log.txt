@@ -1,0 +1,6 @@
+== [B] u_s 正则性与比例实测（c=[0.3, 0.5, 1.0, 2.0], T=600, N=128, 帧距 10 步）==
+口径：⟨u_s⟩_w=跨带线 1D 带内均值（σ_b 支撑 64 格/侧）；箱带=L/8=16 格/侧（exp86 Am 口径）
+落盘 D:\SYNC\mac-desktop\20261203_paper博弈论\数值实验\sweep\measure_sigma_us\B_us_c0p3.csv：1202 行
+落盘 D:\SYNC\mac-desktop\20261203_paper博弈论\数值实验\sweep\measure_sigma_us\B_us_c0p5.csv：1202 行
+落盘 D:\SYNC\mac-desktop\20261203_paper博弈论\数值实验\sweep\measure_sigma_us\B_us_c1p0.csv：1202 行
+落盘 D:\SYNC\mac-desktop\20261203_paper博弈论\数值实验\sweep\measure_sigma_us\B_us_c2p0.csv：1202 行
